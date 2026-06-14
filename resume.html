@@ -5,16 +5,179 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume</title>
+    <style>
+        body{
+            margin: 0;
+               padding: 0;
+            padding-left: 10px;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            width: auto;
+        
+        }
+
+        hr {
+
+            color: gray;
+        }
+
+        
+        
+        
+
+        body img {
+            margin: 0;
+            padding: 0;
+            height: 204px;
+            padding: 0;
+            z-index: 40;
+            position: relative;
+            border-radius: 50%;
+            border: 2px solid gray;
+
+        }
+        .header h1{
+            margin-bottom: 5px;
+        }
+        .header h3{
+            margin-top: 0;
+        }
+
+
+        .intro {
+            display: flex;
+            align-items: center;
+            
+            gap: 323px;
+            
+            
+        }
+
+       
+
+        .box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(97, 94, 94);
+            height: 51px;
+            width: 100%;
+  position: relative;
+  top: -58px;
+        }
+        .container1{
+            flex-grow: 1;
+        }
+        .container2{
+            flex-grow: 2;
+        }
+
+        nav{
+            display: flex;
+             align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+
+        }
+        .header{
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        nav a{
+            font-weight: bold;
+            color: white;
+        }
+        .social a{
+            text-decoration: none;
+            color: blue;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+        }
+        .social a:hover{
+            color: #0077b5;
+            transform:translateX(5px) ;
+        }
+        .resume{
+          max-width: 2433px;
+  width: 90%;
+  margin: auto;
+        }
+        img{
+            max-width: 100%;
+            height: auto;
+            
+        }
+        @media(max-width:600px){
+             .intro{
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            .header{
+                text-align:center;
+            }
+            .box{
+                width: 100%;
+                height: auto;
+                top: 0;
+            }
+            nav{
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                padding: 10px 0;
+            }
+           
+            .container{
+                flex-direction: column;
+            }
+           
+        }
+    </style>
 </head>
 
 <body>
+    <div class="resume">
+    <div class="intro">
+        
+        <img src="image.jpeg" alt="profile picture">
+        <div class="header">
+            <h1><b>RICHA SINGH</b></h1>
+            <h3>Computer Science Student</h3>
+            
+        </div>
+       
+        
+    </div>
 
-    <h1><b>RICHA SINGH</b></h1>
-    <img src="image.jpeg" alt="profile picture" height="205px">
-    <h3>Computer Science Student</h3>
-    <hr>
-    <h3><b>ABOUT ME</b></h3>
-    <div>
+     <div class="box">
+            <hr>
+            <nav>
+            <a href="#aboutsec">About</a>
+            <a href="#contactsec">Contact</a>
+            <a href="#edusec">Education</a>
+            <a href="#techsec">Technical Skills</a>
+            <a href="#extracurrsec">Extracurricular Skills</a>
+            <a href="#projectsec">Projects</a>
+        </nav>
+        </div>
+
+        
+    <div class="container">
+
+
+    <div class="container1">
+        <section id="aboutsec">
+            <h3><b>ABOUT ME</b></h3>
+        </section>
+        
+    <div class="about">
         <ul>
             <li>Computer Science student with strong interest in software development.</li>
             <li>Proficient in java, HTML, python and basic web development concepts.</li>
@@ -22,8 +185,32 @@
         </ul>
     </div>
     <hr>
-    <h3><b>EDUCATION</b></h3>
+
+    <section id="contactsec">
+        <h3><b>Contact Information</b></h3>
+    </section>
+    
     <div>
+        <ul class="social">
+            <li>
+                <a href="https://www.linkedin.com/in/richa-singh-5783b3383/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BcTHCWQRISgmj8%2F9%2BjU5ZvA%3D%3D"
+                    target="_blank">💼linkedIn</a>
+            </li>
+            <li>
+                <a href="richasingh.cts2006@gmail.com" target="_blank">📧gmail</a>
+            </li>
+        </ul>
+    </div>
+
+    </div>
+    
+
+    <div class="container2">
+        <section id="edusec">
+            <h3><b>EDUCATION</b></h3>
+        </section>
+    
+    <div class="education">
         <ul>
             <li>
                 <b>Kamla Nehru Institute of Technology, Sultanpur.</b>
@@ -40,14 +227,20 @@
         </ul>
     </div>
     <hr>
-    <h3><b>TECHNICAL SKILLS</b></h3>
-    <div>
+    <section id="techsec">
+        <h3><b>TECHNICAL SKILLS</b></h3>
+    </section>
+    
+    <div class="tech">
         <p>Languages: Java , C, Python</p>
         <p>Developers Tools: VS Code, GitHub</p>
     </div>
     <hr>
-    <h3><b>EXTRACURRICULAR</b></h3>
-    <div>
+    <section id="extracurrsec">
+        <h3><b>EXTRACURRICULAR</b></h3>
+    </section>
+    
+    <div class="extracurr">
         <ul>
             <li>Sketching</li>
             <li>Volleyball</li>
@@ -55,26 +248,20 @@
         </ul>
     </div>
     <hr>
-    <h3><b>PROJECTS</b></h3>
+    <section id="projectsec">
+        <h3><b>PROJECTS</b></h3>
+    </section>
+    
     <div>
         <ul>
             <li>CS50 Guessing Game Final Project | Python</li>
         </ul>
     </div>
     <hr>
-    <h3><b>Contact Information</b></h3>
-    <div>
-        <ul>
-            <li>
-                <a href="https://www.linkedin.com/in/richa-singh-5783b3383/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BcTHCWQRISgmj8%2F9%2BjU5ZvA%3D%3D"
-                    target="_blank">linkedIn</a>
-            </li>
-            <li>
-                <a href="richasingh.cts2006@gmail.com" target="_blank">gmail</a>
-            </li>
-        </ul>
     </div>
-
+        
+    </div>
+</div>
 </body>
 
 </html>
